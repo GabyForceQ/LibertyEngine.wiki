@@ -1,1 +1,1 @@
-Welcome to the LibertyEngine wiki!
+Welcome to LibertyEngine wiki!
